@@ -77,3 +77,4 @@ Assistant: Claude (Claude Code harness in the Claude app). All entries are Decem
 | 71 | "but since my actual overleaf paper doesn't include the 370 should i chang eit back?" | Advised leaving the label and links as they are. | prompt_log.md |
 | 72 | "how do I turn it in" | Gave the submission steps. | prompt_log.md |
 | 73 | "opened all three" | Marked the three data source links as opened. | proposal.md, prompt_log.md |
+| 74 | "according to the project instructions what else do I need to complete I am trying to get 100 percent" | Checked the repository against the course checklist and listed what is still open. | prompt_log.md |
