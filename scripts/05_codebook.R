@@ -5,7 +5,7 @@ m <- read_delim(I('name|label|type|units|from|how|notes
 state|State|Category|none|FBI state_name|Footnote numbers removed|One of the 50 states
 region|Census region|Category|none|state.region in R|North Central renamed Midwest|
 year|Calendar year|Whole number|year|FBI year|None|
-population|Population used for the rate|Whole number|people|FBI population|None|Publisher definition UNDOCUMENTED
+population|Population used for the rate|Whole number|people|FBI population|None|FBI Crime in the United States tables describe population as Census Bureau estimates as of July 1 (2000 is the census count; 2006-2009 adjusted); the download has no column note, so applying this to it is an assumption
 robberies|Reported and estimated robberies|Whole number|offenses|FBI robbery|Renamed|
 robbery_rate|Robberies per 100,000 residents|Number|per 100,000|robberies, population|robberies / population x 100000|Regression outcome is next year value
 unemployment_rate|Unemployed share of the labor force|Number|percent|BLS unemployment rate|Text to number|2025 averages 11 months
