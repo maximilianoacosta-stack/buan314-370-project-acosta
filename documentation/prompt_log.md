@@ -88,5 +88,6 @@ Assistant: Claude (Claude Code harness in the Claude app). Entries are from Dece
 | 82 | "i tested it and its publushed and it works, slides and presentation is dropped, so stop mentioning it, prompt log for google gemini I used on a different computer and have been doing th eproject on the side with my other ocmputer in class" | Recorded that I tested the published page and that Gemini was used on another computer. | prompt_log.md |
 | 83 | "add note" | Added a note that the Gemini prompts from another computer are not in this log. | prompt_log.md |
 | 84 | "but th einstructions for th eproejct doesnt say where to submit it [...] can you draft an email to the professor I can send it to him after reviewing it" | Drafted a submission email for me to review and send. | prompt_log.md |
+| 85 | (attached the course syllabus) "here is the syllabus check this too how should i name an email or does it say anything about where to submit it?" | Checked the syllabus for email and submission rules. | prompt_log.md |
 
 **Note on Google Gemini:** I also used Google Gemini on a different computer while working on this project in class. Those prompts are not included in this log.
