@@ -7,7 +7,7 @@ Definitions of the raw columns are in data_dictionary.md.
 | state | State | Category | none | 50 categories | 0.0% | FBI state_name | Footnote numbers removed | One of the 50 states |
 | region | Census region | Category | none | 4 categories | 0.0% | state.region in R | North Central renamed Midwest |  |
 | year | Calendar year | Whole number | year | 1995 to 2025 | 0.0% | FBI year | None |  |
-| population | Population used for the rate | Whole number | people | 479,600 to 39,460,000 | 0.0% | FBI population | None | Publisher definition UNDOCUMENTED |
+| population | Population used for the rate | Whole number | people | 479,600 to 39,460,000 | 0.0% | FBI population | None | FBI Crime in the United States tables describe population as Census Bureau estimates as of July 1 (2000 is the census count; 2006-2009 adjusted); the download has no column note, so applying this to it is an assumption |
 | robberies | Reported and estimated robberies | Whole number | offenses | 41 to 104,600 | 0.0% | FBI robbery | Renamed |  |
 | robbery_rate | Robberies per 100,000 residents | Number | per 100,000 | 5.617 to 423.1 | 0.0% | robberies, population | robberies / population x 100000 | Regression outcome is next year value |
 | unemployment_rate | Unemployed share of the labor force | Number | percent | 1.8 to 13.5 | 0.0% | BLS unemployment rate | Text to number | 2025 averages 11 months |
