@@ -1,0 +1,20 @@
+\section{Data}
+Robbery counts and population come from the FBI's estimated crimes file (Summary Reporting System). Unemployment rates come from the Bureau of Labor Statistics' state annual averages. Poverty rates and median household income come from the Census Bureau's Small Area Income and Poverty Estimates. All were downloaded on December 12, 2026.
+
+One row is one state in one year. The data cover the 50 states from 1995 to 2025, or 1,550 rows. The District of Columbia is not included. Table~\ref{tab:vars} lists the key variables.
+
+\begin{table}[H]\centering\caption{Key variables}\label{tab:vars}\small
+\begin{tabular}{ll}
+\toprule
+Variable & Meaning \\
+\midrule
+Robbery rate & Robberies per 100,000 residents \\
+Population & State population used by the FBI \\
+Unemployment rate & Percent of the labor force without work \\
+Poverty rate & Percent of people in poverty \\
+Relative income & State median household income as a percent of the U.S. median that year \\
+Region & Census region: Midwest, Northeast, South, West \\
+Above median & Whether the state's rate is above the median of the 50 states that year \\
+\bottomrule
+\end{tabular}
+\end{table}

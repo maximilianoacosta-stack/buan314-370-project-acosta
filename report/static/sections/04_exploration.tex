@@ -1,0 +1,52 @@
+\section{Exploratory analysis}
+I broke the descriptive statement into twelve questions and wrote what I expected before seeing the results. Two results surprised me (Sections~\ref{sec:unemp} and~\ref{sec:income}). Correlations run from $-1$ to 1; values near 0 mean no straight-line relationship.
+
+\subsection{What is typical and unusual?}
+\input{tables/found1}
+
+\subsection{Which states moved most in the ranking?}
+\input{tables/found2}
+
+\subsection{Did every region share the decline?}
+\input{tables/found3}
+Figure~\ref{fig:q03_region_decline} shows this.
+\fig{0.92}{q03_region_decline}{Median state robbery rate by region, 1995--2025}
+
+\subsection{Did high-robbery states fall more?}
+\input{tables/found4}
+Figure~\ref{fig:q04_high_starters} shows this.
+\fig{0.92}{q04_high_starters}{Starting robbery rate and percent change, 50 states}
+
+\subsection{Do bigger states have higher rates within each region?}
+\input{tables/found5}
+
+\subsection{Does robbery rise when a state's unemployment rises?\label{sec:unemp}}
+\input{tables/found6}
+Figure~\ref{fig:q06_yearly_changes} shows this.
+\fig{0.92}{q06_yearly_changes}{Year-to-year changes in unemployment and robbery rates}
+
+\subsection{Did the link with poverty change?}
+\input{tables/found7}
+
+\subsection{Do lower-income states have more robbery than their neighbors?\label{sec:income}}
+\input{tables/found8}
+Figure~\ref{fig:q08_income_within_region} shows this.
+\fig{0.92}{q08_income_within_region}{Robbery rates by income half within each region}
+
+\subsection{Do states stay above or below the median?}
+\input{tables/found9}
+
+\subsection{Has high robbery moved between regions?}
+\input{tables/found10}
+
+\subsection{Which factor's relationship changed most?}
+\input{tables/found11}
+Figure~\ref{fig:q11_correlation_by_year} shows this.
+\fig{0.92}{q11_correlation_by_year}{Correlation of each factor with the robbery rate, by year}
+
+\subsection{Do 2021 and flagged rows change the results?}
+\input{tables/found12}
+
+\subsection{Correlation matrix}
+Figure~\ref{fig:correlation_matrix} shows how the variables relate across all rows. Next year's robbery rate has a correlation of 0.99 with this year's rate, 0.40 with population and 0.25 with unemployment. Being above the median next year has a correlation of 0.67 with this year's rate, 0.47 with population and 0.25 with unemployment.
+\fig{0.95}{correlation_matrix}{Correlation matrix of the numeric and yes-or-no variables}

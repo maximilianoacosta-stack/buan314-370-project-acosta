@@ -1,0 +1,22 @@
+\begin{longtable}{p{3.2cm}p{4.6cm}p{2.2cm}p{3.2cm}p{5.2cm}p{2cm}}
+\toprule
+Name & Label & Units & Allowed values & Transformation & Missing \\
+\midrule
+\endhead
+state & State & none & 50 categories & Footnote numbers removed & 0.0\% \\
+region & Census region & none & 4 categories & North Central renamed Midwest & 0.0\% \\
+year & Calendar year & year & 1995 to 2025 & None & 0.0\% \\
+population & Population used for the rate & people & 479,600 to 39,460,000 & None & 0.0\% \\
+robberies & Reported and estimated robberies & offenses & 41 to 104,600 & Renamed & 0.0\% \\
+robbery\_rate & Robberies per 100,000 residents & per 100,000 & 5.617 to 423.1 & robberies / population x 100000 & 0.0\% \\
+unemployment\_rate & Unemployed share of the labor force & percent & 1.8 to 13.5 & Text to number & 0.0\% \\
+poverty\_rate & People of all ages in poverty & percent & 5.6 to 23.9 & Text to number & 0.0\% \\
+median\_income & Median household income, current dollars & dollars & 25,350 to 107,600 & Commas removed & 0.0\% \\
+income\_pct\_us & Median income as percent of U.S. median that year & percent & 69.89 to 138.8 & state / U.S. x 100 & 0.0\% \\
+fbi\_note & FBI attached a caveat to the row & 0 or 1 & 0 to 1 & 1 if a note is present & 0.0\% \\
+year\_2021 & Row is from 2021 & 0 or 1 & 0 to 1 & 1 if year is 2021 & 0.0\% \\
+above\_median & Rate above the median of the 50 states that year & 0 or 1 & 0 to 1 & 1 if above & 0.0\% \\
+next\_robbery\_rate & Robbery rate the following year & per 100,000 & 5.617 to 393.2 & Next year, same state & 3.2\% \\
+next\_above\_median & Above the median the following year & 0 or 1 & 0 to 1 & Next year, same state & 3.2\% \\
+\bottomrule
+\end{longtable}

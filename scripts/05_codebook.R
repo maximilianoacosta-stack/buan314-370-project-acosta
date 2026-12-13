@@ -18,7 +18,7 @@ above_median|Rate above the median of the 50 states that year|Category|0 or 1|ro
 next_robbery_rate|Robbery rate the following year|Number|per 100,000|robbery_rate|Next year, same state|Numeric target; blank for 2025
 next_above_median|Above the median the following year|Category|0 or 1|above_median|Next year, same state|Yes-or-no target; 1 = above'), delim = "|", show_col_types = FALSE)
 stopifnot(identical(m$name, names(d)))
-values <- sapply(d, function(x) if (is.numeric(x)) paste(format(signif(range(x, na.rm = TRUE), 4), big.mark = ",", scientific = FALSE, trim = TRUE, drop0trailing = TRUE), collapse = " to ") else paste(length(unique(x)), "categories"))
+values <- sapply(d, function(x) if (is.numeric(x)) paste(format(signif(range(x, na.rm = TRUE), 4), big.mark = if (max(x, na.rm = TRUE) == 2025) "" else ",", scientific = FALSE, trim = TRUE, drop0trailing = TRUE), collapse = " to ") else paste(length(unique(x)), "categories"))
 miss <- sprintf("%.1f%%", 100 * colMeans(is.na(d)))
 writeLines(c("# Codebook for data/processed/state_year.csv", "", "Definitions of the raw columns are in data_dictionary.md.", "",
   "| Name | Label | Type | Units | Allowed values | Missing | From | Transformation | Notes |", "|---|---|---|---|---|---|---|---|---|",
