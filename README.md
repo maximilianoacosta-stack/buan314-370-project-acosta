@@ -33,7 +33,7 @@ The viability scorecard is in [documentation/proposal.md](documentation/proposal
 The downloaded files are already in `data/raw`, so nothing needs to be fetched. Details and file checksums are in [documentation/data_provenance.md](documentation/data_provenance.md).
 
 ## How to run
-Tested with R 4.3.3, readr 2.1.5, dplyr 1.1.4, readxl 1.4.3, tidyr 1.3.1 and ggplot2 3.4.4.
+Tested with R 4.3.3, readr 2.1.5, dplyr 1.1.4, readxl 1.4.3, tidyr 1.3.1 and ggplot2 3.4.4. The full run also finished on a Mac with R 4.6 and newer packages. If `08_figures.R` stops with an error about `@`, choose Session > Restart R, run `install.packages(c("S7", "ggplot2", "scales", "gtable"))` and try again.
 
 1. Install R and RStudio.
 2. In the R console: `install.packages(c("readr", "dplyr", "readxl", "tidyr", "ggplot2"))`
