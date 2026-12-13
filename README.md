@@ -1,6 +1,6 @@
 # Robbery rates across U.S. states, 1995-2025
 
-Maximiliano Acosta · BUAN 314-370 course project · University of San Diego
+Maximiliano Acosta · BUAN 314 course project · University of San Diego
 
 Looking at why some states have more robberies than others, and whether that changed as robbery dropped from 1995 to 2025.
 

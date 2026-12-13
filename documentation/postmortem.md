@@ -1,6 +1,6 @@
 # Postmortem: the AI assistant as a partner
 
-Maximiliano Acosta · BUAN 314-370
+Maximiliano Acosta · BUAN 314
 
 Ratings: **strong partner**, **useful with supervision**, or **left more to be desired**. Evidence comes from the prompt log.
 

@@ -64,3 +64,4 @@ Assistant: Claude (Claude Code harness in the Claude app). All entries are Decem
 | 58 | "use it" | Put the approved AI-use statement in the README, static report and web page. | README.md, docs/index.html, report/static |
 | 59 | (attached the recompiled report PDF) | Checked it matches the latest report text and replaced the PDF in report/. | report/buan314-370-report-acosta.pdf |
 | 60 | "cleanup" | Added the problem statements and run details to the README, wrote and tested a master script, and recorded the Census release date and FBI population note. | README.md, 00_run_all.R, 03_clean.R, 05_codebook.R, documentation, report/static |
+| 61 | "only inlcude BUAN 314 that is the class not 370" | Changed the class label to BUAN 314 on the README, web page, report cover and two documents; kept links and file names. | README.md, docs/index.html, postmortem.md, proposal.md, 00_title.tex |

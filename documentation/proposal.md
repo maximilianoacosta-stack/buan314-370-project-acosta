@@ -1,6 +1,6 @@
 # Project proposal (Milestone 1)
 
-Maximiliano Acosta · BUAN 314-370 · Draft of December 12, 2026
+Maximiliano Acosta · BUAN 314 · Draft of December 12, 2026
 
 ## Research question
 How are differences in state robbery rates related to population size, unemployment, poverty, and household income, and how have these relationships changed as robbery rates declined between 1995 and 2025?
