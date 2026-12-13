@@ -22,7 +22,7 @@ Ratings: **strong partner**, **useful with supervision**, or **left more to be d
 | Version control and GitHub |  |  |  |
 | The replication package |  |  |  |
 | The static report in LaTeX |  |  |  |
-| Preparing the presentation |  |  |  |
+| Preparing the presentation | Not needed anymore | Announcement posted December 9: no asynchronous recorded presentation for project deliverables. | Not needed anymore |
 
 ## Six questions (about 500 to 800 words in all)
 

@@ -48,3 +48,4 @@ Assistant: Claude (Claude Code harness in the Claude app). All entries are Decem
 | 42 | "first before you get tot eh published part.. is it the pages part where it says [...] What domain would you like to add?" | Pointed to the repository's Pages setting instead of the account's. | prompt_log.md |
 | 43 | "published" | Added the public page address to the README and the report cover. | README.md, report/static/sections/00_title.tex |
 | 44 | "postmorterm" | Counted the prompt-log evidence for the 15 tasks and made a blank postmortem for me to write. | postmortem_evidence.md, postmortem.md |
+| 45 | "for preparing the presentation put not needed anymore. see annoucnment made Posted Dec 9 NO ASYNCHRONOUS RECORDED PRESENTATION FOR PROJECT DELIVERABLES.  so do you want me to fill out the postmorem table using the postmorem evidence?" | Marked the presentation row as not needed; explained that the other ratings are mine to make. | postmortem.md |
