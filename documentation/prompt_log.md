@@ -78,3 +78,4 @@ Assistant: Claude (Claude Code harness in the Claude app). All entries are Decem
 | 72 | "how do I turn it in" | Gave the submission steps. | prompt_log.md |
 | 73 | "opened all three" | Marked the three data source links as opened. | proposal.md, prompt_log.md |
 | 74 | "according to the project instructions what else do I need to complete I am trying to get 100 percent" | Checked the repository against the course checklist and listed what is still open. | prompt_log.md |
+| 75 | "provide me anything I need so I can rewrite them. for the gemini prompts its okay, I used it on my own. finish." | Ran the number audit, saved software versions, ran a fresh-copy test, updated the README and made a rewrite worksheet. | 12_number_audit.R, 00_run_all.R, number_audit.md, software_versions.txt, fresh_copy_test.md, README.md |

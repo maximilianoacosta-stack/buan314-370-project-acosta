@@ -4,7 +4,7 @@ Maximiliano Acosta · BUAN 314 course project · University of San Diego
 
 Looking at why some states have more robberies than others, and whether that changed as robbery dropped from 1995 to 2025.
 
-**Status:** data cleaned, models fitted and a first version of the static report compiled. A first version of the interactive report is built.
+**Status:** analysis, static report and interactive report complete.
 
 ## Research question
 How are differences in state robbery rates related to population size, unemployment, poverty, and household income, and how have these relationships changed as robbery rates declined between 1995 and 2025?
@@ -33,7 +33,7 @@ The viability scorecard is in [documentation/proposal.md](documentation/proposal
 The downloaded files are already in `data/raw`, so nothing needs to be fetched. Details and file checksums are in [documentation/data_provenance.md](documentation/data_provenance.md).
 
 ## How to run
-Tested with R 4.3.3, readr 2.1.5, dplyr 1.1.4, readxl 1.4.3, tidyr 1.3.1 and ggplot2 3.4.4. The full run also finished on a Mac with R 4.6 and newer packages. If `08_figures.R` stops with an error about `@`, choose Session > Restart R, run `install.packages(c("S7", "ggplot2", "scales", "gtable"))` and try again.
+Tested with R 4.3.3, readr 2.1.5, dplyr 1.1.4, readxl 1.4.3, tidyr 1.3.1 and ggplot2 3.4.4 ([how to restore these versions](documentation/software_versions.txt)). The full run also finished on a Mac with R 4.6 and newer packages. If `08_figures.R` stops with an error about `@`, choose Session > Restart R, run `install.packages(c("S7", "ggplot2", "scales", "gtable"))` and try again.
 
 1. Install R and RStudio.
 2. In the R console: `install.packages(c("readr", "dplyr", "readxl", "tidyr", "ggplot2"))`
@@ -56,6 +56,7 @@ Tested with R 4.3.3, readr 2.1.5, dplyr 1.1.4, readxl 1.4.3, tidyr 1.3.1 and ggp
 | `09_models.R` | Both regression models and their figures |
 | `10_report_files.R` | Tables and figures for the LaTeX report |
 | `11_export_page_data.R` | Writes the data into the web page |
+| `12_number_audit.R` | Checks the report and page numbers against their sources |
 
 ## Folders
 | Folder | Contents |

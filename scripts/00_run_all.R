@@ -1,7 +1,7 @@
 # Master script: runs every numbered script in order, each in a clean R session.
 # Run from the project folder:  source("scripts/00_run_all.R")
 scripts <- c("01_viability_screen.R", "02_audit_raw.R", "03_clean.R", "04_validate.R", "05_codebook.R",
-             "06_explore.R", "08_figures.R", "09_models.R", "10_report_files.R", "11_export_page_data.R")
+             "06_explore.R", "08_figures.R", "09_models.R", "10_report_files.R", "11_export_page_data.R", "12_number_audit.R")
 # 07_style.R is not listed: 08 and 09 load it.
 if (!dir.exists("data/raw")) stop("Set the working directory to the project folder first.")
 rscript <- file.path(R.home("bin"), "Rscript")
