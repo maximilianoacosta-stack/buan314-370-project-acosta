@@ -28,3 +28,4 @@ Assistant: Claude (Claude Code harness in the Claude app). All entries are Decem
 | 22 | "what do you mean still open for my first two milestones?" | Explained the two milestones and the items left in each. | prompt_log.md |
 | 23 | "okay audit" | Wrote the raw data audit. It showed the earlier claim that Florida and North Dakota lack 2025 data was wrong (footnote marks in the names); corrected the scorecard. | 02_audit_raw.R, data_audit.md, proposal.md |
 | 24 | "i thought this research is only for robbery rates" | Confirmed robbery is the only outcome; other crime columns come with the FBI file and are not used. | prompt_log.md |
+| 25 | "can you include a writing part that explains that I decided to not edit raw files [...] Other than that plan" | Drafted decision notes for me to rewrite, and the cleaning plan with blank decisions. | decision_notes.md, cleaning_plan.md |
