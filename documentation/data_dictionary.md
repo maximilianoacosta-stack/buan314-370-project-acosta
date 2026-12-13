@@ -8,7 +8,7 @@ Covers every column as downloaded. The codebook for the cleaned data is a separa
 | year | Calendar year | UNDOCUMENTED (read from column name) | Yes |
 | state_abbr | State abbreviation; blank on national rows | UNDOCUMENTED (observed in file) | No |
 | state_name | State name; blank on national rows | UNDOCUMENTED (observed in file) | Yes |
-| population | Population used with the crime counts | UNDOCUMENTED (no column definition found) | Yes |
+| population | Population used with the crime counts | FBI Crime in the United States tables describe population as Census Bureau estimates as of July 1 (2000 is the census count; 2006-2009 adjusted); the download has no column note, so applying this to it is an assumption (https://ucr.fbi.gov/crime-in-the-u.s/2011/crime-in-the-u.s.-2011/data-decs/table-1-data-declaration) | Yes |
 | violent_crime | Murder and nonnegligent manslaughter, rape, robbery and aggravated assault | [2] | No |
 | homicide | Murder: "the willful (nonnegligent) killing of one human being by another" | [1] | No |
 | rape_legacy | Rape under the older definition; the difference between the two is UNDOCUMENTED here | [2] | No |

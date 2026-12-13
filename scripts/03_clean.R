@@ -59,6 +59,7 @@ log_step("Created region, robbery_rate, year_2021, above_median and next-year ta
 write_csv(d, "data/processed/state_year.csv")
 writeLines(c("# Wrangling log", "", "Kept without changing values: large one-year jumps (plan 7A), all years around the 2005 Census change (10A) and the 11-month 2025 unemployment averages (11A).", "",
              "Rows before and after refer to the FBI table, then the joined table.", "",
-             "| Step | What changed | Why | Rows before | Rows after | Script |", "|---|---|---|---|---|---|", unlist(steps)),
+             "| Step | What changed | Why | Rows before | Rows after | Script |", "|---|---|---|---|---|---|", unlist(steps), "",
+             "Interactive report (`11_export_page_data.R`): the processed data are not changed. For the page only, the script summarizes them (regional medians, state averages, box summaries, correlations) and rounds numbers to 4 decimals."),
            "documentation/wrangling_log.md")
 cat(unlist(steps), sep = "\n")
