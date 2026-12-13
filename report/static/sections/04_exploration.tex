@@ -5,9 +5,9 @@ Twelve questions guided the analysis, each with an expectation written before th
 The median state-year had 81 robberies per 100,000 residents and the average was 91, pulled up by high outliers. The highest value was Maryland in 1995, at 423. Rankings also moved considerably. Between 1995--99 and 2021--25, Colorado rose from 37th to 10th highest, while Florida fell from 5th to 26th.
 
 \subsection{Robbery fell in every region}
-From 1995 to 2025 the median state's rate fell 82\% in the South, 80\% in the Northeast, 76\% in the Midwest and 62\% in the West (Figure~\ref{fig:q03_region_decline}).
+From 1995 to 2025, the median state's rate dropped 82\% in the South, 80\% in the Northeast, 76\% in the Midwest and 62\% in the West (Figure~\ref{fig:q03_region_decline}).
 \fig{0.82}{q03_region_decline}{Median state robbery rate by region.}
-States that started highest fell furthest (Figure~\ref{fig:q04_high_starters}). The highest quarter declined 72\% on average and the lowest quarter 28\%, narrowing the gap between states. North Dakota is an outlier; excluding it, the lowest quarter fell 44\%.
+States that started highest dropped the most (Figure~\ref{fig:q04_high_starters}). The top quarter dropped 72\% on average and the bottom quarter dropped 28\%, making the gap between states smaller. North Dakota stands out as an outlier, and without it the bottom quarter dropped 44\%.
 \fig{0.82}{q04_high_starters}{Starting rate and percent change by state.}
 
 \subsection{Persistence and regional shifts}
@@ -17,20 +17,20 @@ Most states stayed on one side of the national median: 27 never crossed it, 11 c
 Larger states tended to have higher rates, not only higher totals. The correlation between population and robbery rate was 0.73 in the Midwest, 0.69 in the Northeast, 0.41 in the West and 0.11 in the South.
 
 \subsection{Unemployment: a link between states, not between years}
-I expected robbery to rise when a state's unemployment rose. It did not: the correlation between their yearly changes was $-0.07$ (Figure~\ref{fig:q06_yearly_changes}). Robbery rose in 30\% of cases when unemployment went up and in 36\% when it went down.
+I thought robbery would go up when unemployment went up in a state, but it didn't really happen, with a $-0.07$ link between yearly changes (Figure~\ref{fig:q06_yearly_changes}). Robbery went up 30\% of the time when unemployment rose and 36\% of the time when it fell.
 \fig{0.82}{q06_yearly_changes}{Yearly changes in unemployment and robbery.}
-Comparing states within the same year gives a different picture. The unemployment correlation rose from 0.28 in 1995--99 to 0.56 in 2021--25, the largest change of any factor (Figure~\ref{fig:q11_correlation_by_year}). The other three moved by 0.07 or less.
+Looking at states in the same year shows something else. The unemployment link went from 0.28 in 1995--99 to 0.56 in 2021--25, changing more than the other factors, which all moved by 0.07 or less (Figure~\ref{fig:q11_correlation_by_year}).
 \fig{0.82}{q11_correlation_by_year}{Correlation of each factor with the robbery rate, by year.}
 
 \subsection{Poverty and income}
-The poverty correlation was weak throughout: 0.18 in 1995--2004, 0.07 in 2005--2014 and 0.26 in 2015--2025. Income produced the clearest surprise. I expected lower-income states to have more robbery than their regional neighbors, but the reverse held in all four regions (Figure~\ref{fig:q08_income_within_region}). Median rates for upper- and lower-income halves were 130 and 84 in the South, 92 and 31 in the Northeast, 81 and 61 in the West, and 80 and 56 in the Midwest.
+The poverty correlation was weak throughout: 0.18 in 1995--2004, 0.07 in 2005--2014 and 0.26 in 2015--2025. Income was the biggest surprise for me. I figured lower-income states would have higher robbery than nearby states in the same region, but it was the opposite in all four regions. Median rates for higher- and lower-income halves were 130 and 84 in the South, 92 and 31 in the Northeast, 81 and 61 in the West, and 80 and 56 in the Midwest (Figure~\ref{fig:q08_income_within_region}).
 \fig{0.82}{q08_income_within_region}{Robbery rates by income half within region.}
-This does not show that income leads to robbery. A factor not in the data, such as how urban a state is, could explain part of the pattern.
+This doesn't mean higher income causes robbery, since something missing from the data like how urban a state is could help explain it.
 
 \subsection{Sensitivity check}
 Removing 2021 or the rows with FBI notes changes the main correlations by at most 0.02. State rankings were not retested.
 
 \subsection{Correlation matrix}
-Next year's rate is correlated 0.99 with this year's rate, 0.40 with population and 0.25 with unemployment. Being above the median next year is correlated 0.67 with this year's rate, 0.47 with population and 0.25 with unemployment (Figure~\ref{fig:correlation_matrix}).
+Next year's rate has a 0.99 link with this year's rate, 0.40 with population and 0.25 with unemployment. Being above the median next year has a 0.67 link with this year's rate, 0.47 with population and 0.25 with unemployment (Figure~\ref{fig:correlation_matrix}).
 \fig{0.86}{correlation_matrix}{Correlation matrix.}
 \FloatBarrier
