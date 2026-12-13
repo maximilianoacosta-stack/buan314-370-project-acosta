@@ -85,9 +85,24 @@ Assistant: Claude (Claude Code harness in the Claude app). Entries are from Dece
 | 79 | (pasted my model figure sentences with numbers and my rewritten postmortem answer 4) | Added them to the report, web page and postmortem; changed \"flags\" to \"including\" for the 179 predictions. | 05_models.tex, docs/index.html, postmortem.md |
 | 80 | (attached the recompiled report PDF) | Checked it against the latest source and replaced the PDF in the report folder. | report/buan314-370-report-acosta.pdf, prompt_log.md |
 | 81 | "okay great so i just have to submit this link? and then the professor will see everything about this project?" | Explained what the repository link shows. | prompt_log.md |
-| 82 | "i tested it and its publushed and it works, slides and presentation is dropped, so stop mentioning it, prompt log for google gemini I used on a different computer and have been doing th eproject on the side with my other ocmputer in class" | Recorded that I tested the published page and that Gemini was used on another computer. | prompt_log.md |
-| 83 | "add note" | Added a note that the Gemini prompts from another computer are not in this log. | prompt_log.md |
-| 84 | "but th einstructions for th eproejct doesnt say where to submit it [...] can you draft an email to the professor I can send it to him after reviewing it" | Drafted a submission email for me to review and send. | prompt_log.md |
-| 85 | (attached the course syllabus) "here is the syllabus check this too how should i name an email or does it say anything about where to submit it?" | Checked the syllabus for email and submission rules. | prompt_log.md |
+| 82 | "do you think that will affect my grade>" | Said it might, and pointed to how close the report wording is to the assistant drafts. | none |
+| 83 | "I did send my intrepratations" | Confirmed they are in the report and suggested being ready to explain them. | none |
+| 84 | "quick check just say or no does it have this..Final submission Repository link giving access to the replication package, static report, interactive report, recording and postmortem" | Answered yes, except the recording, which the professor dropped. | none |
+| 85 | (attached the submission checklist and rubric) "quick check again say yes or no if everything is on here.." | Answered no and listed the exceptions. | none |
+| 86 | "i tested it and its publushed and it works, slides and presentation is dropped, so stop mentioning it, prompt log for google gemini I used on a different computer and have been doing th eproject on the side with my other ocmputer in class" | Recorded that I tested the published page and that Gemini was used on another computer. | prompt_log.md |
+| 87 | "add note" | Added a note that the Gemini prompts from another computer are not in this log. | prompt_log.md |
+| 88 | "but th einstructions for th eproejct doesnt say where to submit it [...] can you draft an email to the professor I can send it to him after reviewing it" | Drafted a submission email for me to review and send. | prompt_log.md |
+| 89 | "there is this Course GitHub Repository Links to an external site." | Asked for the link address. | none |
+| 90 | "https://github.com/slevkoff/CLASS_DATA" | Read the page: it holds class data, with no submission instructions found. | none |
+| 91 | "what can i put for the email sibject like something liek this PROJECT DELIVERABLES" | Suggested a subject line. | none |
+| 92 | (attached the course syllabus) "here is the syllabus check this too how should i name an email or does it say anything about where to submit it?" | Checked the syllabus for email and submission rules. | prompt_log.md |
+| 93 | "but dont i put the seciton too" | Suggested adding section 01 to the subject. | none |
+| 94 | "the link you provided me in the email draft. is different from this one..https://maximilianoacosta-stack.github.io/buan314-370-project-acosta/" | Explained the repository link and the web page link. | none |
+| 95 | "so which one do I submit according to the instructions" | Gave the repository link. | none |
+| 96 | "Check my repository for public safety before I submit it for BUAN 314-370. Do not change or delete anything in `data/raw/`. [...] ask me before making or committing any changes." | Scanned files and history and reported findings; changed nothing. | none |
+| 97 | "With that I have gone through the documentation, scripts, outputs, and results for my project myself [...] keep the repository and logs as they stand without making unapproved edits or changing my raw data." | Made no changes; listed what would stay as it was. | none |
+| 98 | "If i told you i checked everything, why are you telling me that I need ot reveiww the choices" | Explained the sentence was still in the cleaning plan file. | none |
+| 99 | "update that line" | Changed one sentence to say I reviewed the cleaning choices. | cleaning_plan.md |
+| 100 | "and for the prompt include the most recent messages" | Added the missing recent messages to this log. | prompt_log.md |
 
 **Note on Google Gemini:** I also used Google Gemini on a different computer while working on this project in class. Those prompts are not included in this log.
