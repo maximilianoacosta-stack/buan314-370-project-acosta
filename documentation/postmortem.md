@@ -28,11 +28,11 @@ Ratings: **strong partner**, **useful with supervision**, or **left more to be d
 
 ### Where was the assistant the strongest partner, and what about that task made it so?
 
-The AI was strongest in gathering the data, condensing it and providing me feedback according to the project’s instructions. It was swift to provide me code and help with errors on my screen. It also helped me navigate the applications, explaining to me how to use and input data. It helped me figure out whether or not the data I donwlaoded was compatible with my research question.
+The AI was strongest in gathering the data, condensing it and providing me feedback according to the project’s instructions. It was swift to provide me code and help with errors on my screen. It also helped me navigate the applications, explaining to me how to use and input data. It helped me figure out whether or not the data I downloaded was compatible with my research question.
 
 ### Where did it leave the most to be desired, and what did that cost you: time, a wrong turn, an error that nearly reached a report?
 
-It took me alot of time to download the files and then input it to the chat and have it figure it out and help me gather the important details of it.  It didn’t have too many errors to be worried about that required alot of time.
+It took me a lot of time to download the files and then input them into the chat and have it figure it out and help me gather the important details of it. It didn’t have too many errors to be worried about that required a lot of time.
 
 ### Describe one mistake by the assistant that you caught, and how you caught it. Then describe one you nearly missed.
 
@@ -43,8 +43,8 @@ I caught an outlier that I then noticed and told it to clean the data per these 
 
 ### Which part of this project could you now do without an assistant? Which part could you not?
 
-I could do the data anlyzation, I could use the R studio with less help. I can use the other applications like Github and Overleaf. I can create my research question and identity if the data works well.
+I could do the data analysis, and I could use RStudio with less help. I can use the other applications like GitHub and Overleaf. I can create my research question and identify if the data works well.
 
 ### In three sentences, what would you tell a student starting this project next term?
 
-Rely on AI with all the heavy lifting, you just double check that it is doing what you are asking it to do. Make sure you understand your research question and read research paper to help you understand so you can direct the AI. Keep everything organized from the very start, from the folders, the data, and the chats.
+Rely on AI for all the heavy lifting; you just double-check that it is doing what you are asking it to do. Make sure you understand your research question and read research papers to help you understand so you can direct the AI. Keep everything organized from the very start, from the folders, the data, and the chats.
