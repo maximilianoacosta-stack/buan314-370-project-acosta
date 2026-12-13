@@ -1,0 +1,12 @@
+{
+  "Midwest": "#E69F00",
+  "Northeast": "#0072B2",
+  "South": "#D55E00",
+  "West": "#009E73",
+  "Population": "#CC79A7",
+  "Unemployment rate": "#000000",
+  "Poverty rate": "#56B4E9",
+  "Relative income": "#777777",
+  "Lower-income half": "#F0E442",
+  "Upper-income half": "#7F6BB0"
+}

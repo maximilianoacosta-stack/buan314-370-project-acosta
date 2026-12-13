@@ -1,0 +1,31 @@
+"first","second","correlation"
+"Robbery rate","Next year's rate",0.99
+"Above median (0/1)","Next year above (0/1)",0.9
+"Population","Robberies",0.89
+"Year","Median income ($)",0.81
+"Poverty rate","Relative income",-0.74
+"Above median (0/1)","Next year's rate",0.67
+"Robbery rate","Next year above (0/1)",0.67
+"Next year's rate","Next year above (0/1)",0.67
+"Robbery rate","Above median (0/1)",0.66
+"Robberies","Robbery rate",0.61
+"Robberies","Next year's rate",0.6
+"Median income ($)","Relative income",0.53
+"Robberies","Above median (0/1)",0.48
+"Robberies","Next year above (0/1)",0.48
+"Population","Above median (0/1)",0.47
+"Population","Next year above (0/1)",0.47
+"Year","Robbery rate",-0.45
+"Year","Next year's rate",-0.44
+"Unemployment rate","Poverty rate",0.43
+"Poverty rate","Median income ($)",-0.41
+"Population","Robbery rate",0.4
+"Population","Next year's rate",0.4
+"Robbery rate","Median income ($)",-0.29
+"Median income ($)","Next year's rate",-0.28
+"Robbery rate","Unemployment rate",0.27
+"Unemployment rate","Above median (0/1)",0.25
+"Unemployment rate","Next year's rate",0.25
+"Unemployment rate","Next year above (0/1)",0.25
+"Robberies","Unemployment rate",0.22
+"Year","Year 2021 (0/1)",0.22

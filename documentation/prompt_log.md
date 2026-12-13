@@ -33,3 +33,4 @@ Assistant: Claude (Claude Code harness in the Claude app). All entries are Decem
 | 27 | "explore make sure the questions are unique and are intersting and each provide a new insight" | Drafted 12 sub-questions with blank expectations; ran no analysis. | eda_plan.md |
 | 28 | "1: I think most states will cluster near a moderate robbery baseline [...] 12: I think 2021 and flagged rows will shift some numbers [...]" | Recorded my 12 expectations and computed the summary tables; "What I found" left for me. | 06_explore.R, output/tables, eda_plan.md |
 | 29 | "What I Found (1–12) [...]" | Recorded my 12 findings word for word and checked the numbers against the tables. | eda_plan.md |
+| 30 | "In `eda_plan.md`, update finding #1 [...] Make figures now" | Changed finding 1 wording; made six figures, the palette and the correlation matrix. | eda_plan.md, 07_style.R, 08_figures.R, output |

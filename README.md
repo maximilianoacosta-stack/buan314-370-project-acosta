@@ -22,7 +22,7 @@ FBI estimated crimes, BLS state unemployment, and Census SAIPE poverty and incom
 
 ## How to run
 1. Install R and RStudio.
-2. In the R console: `install.packages(c("readr", "dplyr", "readxl"))`
+2. In the R console: `install.packages(c("readr", "dplyr", "readxl", "tidyr", "ggplot2"))`
 3. Download this repository and unzip it.
 4. Set the working directory to the project folder.
-5. Run in this order: `source("scripts/01_viability_screen.R")`, then `02_audit_raw.R`, `03_clean.R`, `04_validate.R`, `05_codebook.R` and `06_explore.R` the same way.
+5. Run in this order: `source("scripts/01_viability_screen.R")`, then `02_audit_raw.R`, `03_clean.R`, `04_validate.R`, `05_codebook.R`, `06_explore.R` and `08_figures.R` the same way (`07_style.R` is loaded by `08_figures.R`).
