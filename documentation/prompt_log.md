@@ -62,3 +62,4 @@ Assistant: Claude (Claude Code harness in the Claude app). All entries are Decem
 | 56 | "okay here is the rest in my own words. . Where Was the Assistant the Strongest Partner [...]" (my six answers) | Put my answers in the postmortem, added my two quoted prompts from the log under answer 4, and linked it from the README. | postmortem.md, README.md |
 | 57 | "1. Five Missing \"What I Had to Supply or Catch\" Rows [...] 2. Revised Answer 4 [...] 3. Draft AI-Use Statement [...]" | Added four of the five rows and the revised answer 4. Held back the web page row and the new AI-use statement because parts do not match the record. | postmortem.md |
 | 58 | "use it" | Put the approved AI-use statement in the README, static report and web page. | README.md, docs/index.html, report/static |
+| 59 | (attached the recompiled report PDF) | Checked it matches the latest report text and replaced the PDF in report/. | report/buan314-370-report-acosta.pdf |
