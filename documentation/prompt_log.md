@@ -1,6 +1,6 @@
 # Prompt log
 
-Assistant: Claude (Claude Code harness in the Claude app). All entries are December 12, 2026. Reconstructed from the chat at the end of the first session, not written after each prompt; check it against the chat. Wording is as typed; [...] marks a cut.
+Assistant: Claude (Claude Code harness in the Claude app). Entries are from December 12 and 13, 2026. The early entries were reconstructed from the chat afterwards, not written after each prompt. Wording is as typed; [...] marks a cut.
 
 | # | My prompt | What happened | Files |
 |---|---|---|---|
