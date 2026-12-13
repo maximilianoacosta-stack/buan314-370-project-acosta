@@ -16,9 +16,9 @@ How are differences in state robbery rates related to population size, unemploym
 ## Data sources (open each link and confirm before submitting)
 | Source | Publisher | Page | Opened by me? |
 |---|---|---|---|
-| Estimated crimes, Summary Reporting System | FBI | https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads | |
-| Local Area Unemployment Statistics, state annual averages | Bureau of Labor Statistics | https://www.bls.gov/lau/rdscnp16.htm | |
-| Small Area Income and Poverty Estimates (SAIPE) | U.S. Census Bureau | https://www.census.gov/data-tools/demo/saipe/ | |
+| Estimated crimes, Summary Reporting System | FBI | https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads | Yes, December 13, 2026 |
+| Local Area Unemployment Statistics, state annual averages | Bureau of Labor Statistics | https://www.bls.gov/lau/rdscnp16.htm | Yes, December 13, 2026 |
+| Small Area Income and Poverty Estimates (SAIPE) | U.S. Census Bureau | https://www.census.gov/data-tools/demo/saipe/ | Yes, December 13, 2026 |
 
 ## Viability scorecard
 Evidence comes from the four downloaded files and scripts/01_viability_screen.R.

@@ -74,3 +74,6 @@ Assistant: Claude (Claude Code harness in the Claude app). All entries are Decem
 | 68 | "for this can you provide me the links .. open the three source links in proposal.md" | Gave the three data source links. | prompt_log.md |
 | 69 | "alos this link https://github.com/maximilianoacosta-stack/buan314-370-project-acosta has the 370 how do I take it off" | Explained how to rename the repository, what it would break, and that the course instructions use that name. No rename made. | prompt_log.md |
 | 70 | (pasted RStudio output ending "All 10 scripts finished in 13 seconds.") | Recorded in the README that the full run also finished on my Mac, with the fix for the figure error. | README.md, prompt_log.md |
+| 71 | "but since my actual overleaf paper doesn't include the 370 should i chang eit back?" | Advised leaving the label and links as they are. | prompt_log.md |
+| 72 | "how do I turn it in" | Gave the submission steps. | prompt_log.md |
+| 73 | "opened all three" | Marked the three data source links as opened. | proposal.md, prompt_log.md |
