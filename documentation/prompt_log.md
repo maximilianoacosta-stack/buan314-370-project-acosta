@@ -24,3 +24,4 @@ Assistant: Claude (Claude Code harness in the Claude app). All entries are Decem
 | 18 | "maximilianoacosta-stack this is my github username.  should I include the vudget data then? and can you do the full data dictionaries then then." | Recommended leaving budget data out; wrote the dictionary; updated the Documentation score. | data_dictionary.md, proposal.md |
 | 19 | "what should i put  as a descirption [...]", "do i add a license?", "okay I created it now" | Suggested a description, no license; added README, CLAUDE.md, .gitignore and folders. | README.md, CLAUDE.md, .gitignore |
 | 20 | "okay I connected it. Take off the ai use statement written in my name" | Removed the statement from the README. Upload attempt refused: Claude GitHub App lacked access. | README.md |
+| 21 | "done" | Uploaded the project to GitHub and checked that the upload matched. | prompt_log.md |
