@@ -1,0 +1,8 @@
+term,estimate,std_error,p_value
+(Intercept),1.65,0.846,0.051
+robbery_rate,0.9382,0.00481,0
+population_millions,0.01364,0.0421,0.75
+unemployment_rate,-0.01567,0.142,0.91
+regionNortheast,-0.4547,0.807,0.57
+regionSouth,0.3096,0.716,0.67
+regionWest,0.6155,0.74,0.41

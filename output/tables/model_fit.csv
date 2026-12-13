@@ -1,0 +1,13 @@
+measure,value
+rows,1500
+r_squared_regression,0.9709
+rmse_regression,9.9689
+r_squared_lpm,0.5001
+lowest_probability,-0.0537
+highest_probability,2.1174
+outside_0_1,179
+share_outside_0_1,0.1193
+share_correct,0.8527
+share_correct_majority_guess,0.5
+share_yes_actual,0.5
+mean_predicted_probability,0.5

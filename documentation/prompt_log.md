@@ -35,3 +35,4 @@ Assistant: Claude (Claude Code harness in the Claude app). All entries are Decem
 | 29 | "What I Found (1–12) [...]" | Recorded my 12 findings word for word and checked the numbers against the tables. | eda_plan.md |
 | 30 | "In `eda_plan.md`, update finding #1 [...] Make figures now" | Changed finding 1 wording; made six figures, the palette and the correlation matrix. | eda_plan.md, 07_style.R, 08_figures.R, output |
 | 31 | "use these... also can you add this North Dakota is an outlier; excluding it, the lowest quarter fell 44%." | Added the sentence to finding 4; recorded the predictors in a model plan; fitted nothing. | eda_plan.md, model_plan.md |
+| 32 | "This year's robbery rate: A higher rate pushes next year's robbery up because crime levels tend to carry momentum [...] Region: I expect the South to be highest [...]" | Recorded my four expectations, then fitted both linear regressions. | model_plan.md, 09_models.R, output |
