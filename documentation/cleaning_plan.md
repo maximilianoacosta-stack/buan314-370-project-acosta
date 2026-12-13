@@ -1,6 +1,6 @@
 # Cleaning plan (carried out December 13, 2026)
 
-Based on documentation/data_audit.md. I told the assistant to choose what made sense under the course instructions; these are its recommendations, which I need to review. Row counts are for the study set (50 states, 1995-2025).
+Based on documentation/data_audit.md. I told the assistant to choose what made sense under the course instructions, and I have since reviewed these choices. Row counts are for the study set (50 states, 1995-2025).
 
 | # | Problem and evidence | Options | Recommended and why | Rows or values affected | My decision |
 |---|---|---|---|---|---|
