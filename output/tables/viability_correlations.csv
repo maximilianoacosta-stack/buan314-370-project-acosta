@@ -1,0 +1,7 @@
+"","robbery_rate","next_rate","next_increase","next_above_median"
+"year",-0.452,-0.442,-0.055,0
+"robbery_rate",1,0.985,-0.123,0.67
+"population",0.399,0.405,-0.076,0.465
+"unemployment",0.269,0.251,-0.019,0.25
+"poverty",0.125,0.114,0.01,0.187
+"income",-0.293,-0.274,-0.064,0.052

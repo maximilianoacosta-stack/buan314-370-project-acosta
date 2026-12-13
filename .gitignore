@@ -1,0 +1,16 @@
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+scratch/
+*.tmp
+*~
+$RECYCLE.BIN/
+Thumbs.db
+.env
+.Renviron
+*.key
+*.pem
+*.zip
+!data/raw/*.zip
+# Files over 50 MB must not be committed

@@ -1,0 +1,26 @@
+# Prompt log
+
+Assistant: Claude (Claude Code harness in the Claude app). All entries are December 12, 2026. Reconstructed from the chat at the end of the first session, not written after each prompt; check it against the chat. Wording is as typed; [...] marks a cut.
+
+| # | My prompt | What happened | Files |
+|---|---|---|---|
+| 1 | "complete my project" | Assistant asked about progress, topic, language, deadline. | none |
+| 2 | "How have reported robbery rates per 100,000 residents changed across U.S. states over time [...] this is what I have so far what fdo you need from me" | Assistant reviewed my draft. | none |
+| 3 | "continue, my class has been using r studio, in the instructions it also said to use leaf platform" | Asked for three data files; flagged missing prescriptive statement. | none |
+| 4 | (attached three files) | Loop: all three unsuitable (agency-level, 2025 only, wrong measure). | none |
+| 5 | "Try again with the built-in browser" | FBI, BLS and Census files downloaded. | four raw files |
+| 6 | "so what do you need from me becuase i keep downloading th esame file" | Loop: repeated Census downloads under one file name. | saipe_poverty.csv |
+| 7 | "what do you need just download it or ask me i am waiting to continue" / "saved" | All four files confirmed. | none |
+| 8 | (session continued) | R screen: 1,548 rows. Loop: "rate will increase" target failed (0.12). | 01_viability_screen.R |
+| 9 | "is this in line with the project and what my professor wants. Here is are the project instructions." | Compared with instructions; added year and group check. | 01_viability_screen.R |
+| 10 | "fo i need to use r studio though? or can I use overleaf or does it matter [...]" | Explained tools and rubric weights. | none |
+| 11 | "okay I am on r studio what do I do now" | Run instructions. | none |
+| 12 | "Error: `path` does not exist" and pasted console output | Working directory was wrong; fixed with setwd. | none |
+| 13 | "[...] it ran" | Output matched the assistant's. | output/tables/viability_correlations.csv |
+| 14 | "which one do you think fit bests based on the data and is a strong research question that is interesting" | Assistant recommended a question and showed correlations by period. | none |
+| 15 | "How are differences in state robbery rates related to population size [...] i prefer this" | Question chosen. | none |
+| 16 | Three draft problem statements, "how is this?" | Problems listed: target, missing drivers, unit, objective. | none |
+| 17 | Revised statements, "how is this [...]" | Passed; proposal, provenance and this log drafted. | documentation/ |
+| 18 | "maximilianoacosta-stack this is my github username.  should I include the vudget data then? and can you do the full data dictionaries then then." | Recommended leaving budget data out; wrote the dictionary; updated the Documentation score. | data_dictionary.md, proposal.md |
+| 19 | "what should i put  as a descirption [...]", "do i add a license?", "okay I created it now" | Suggested a description, no license; added README, CLAUDE.md, .gitignore and folders. | README.md, CLAUDE.md, .gitignore |
+| 20 | "okay I connected it. Take off the ai use statement written in my name" | Removed the statement from the README. Upload attempt refused: Claude GitHub App lacked access. | README.md |
