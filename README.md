@@ -4,7 +4,7 @@ Maximiliano Acosta · BUAN 314-370 course project · University of San Diego
 
 Looking at why some states have more robberies than others, and whether that changed as robbery dropped from 1995 to 2025.
 
-**Status:** data cleaned, models fitted and a first version of the static report compiled. The interactive report and recording are not done yet.
+**Status:** data cleaned, models fitted and a first version of the static report compiled. The interactive report is not done yet.
 
 ## Research question
 How are differences in state robbery rates related to population size, unemployment, poverty, and household income, and how have these relationships changed as robbery rates declined between 1995 and 2025?
@@ -14,7 +14,6 @@ The three problem statements and the viability scorecard are in [documentation/p
 ## Links
 - Static report (PDF): [report/buan314-370-report-acosta.pdf](report/buan314-370-report-acosta.pdf)
 - Interactive report: not yet available
-- Recorded presentation: not yet available
 - Postmortem: not yet written
 
 ## Data
