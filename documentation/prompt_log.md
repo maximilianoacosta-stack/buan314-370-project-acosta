@@ -72,3 +72,4 @@ Assistant: Claude (Claude Code harness in the Claude app). All entries are Decem
 | 66 | "use it" | Added the approved line to the web page row of the postmortem table. | postmortem.md |
 | 67 | (attached RStudio output from running 00_run_all.R) | The first six scripts ran; 08_figures.R stopped with a plotting package error on the newer version. Not yet fixed; a safety check blocked installing that version to reproduce it. | prompt_log.md |
 | 68 | "for this can you provide me the links .. open the three source links in proposal.md" | Gave the three data source links. | prompt_log.md |
+| 69 | "alos this link https://github.com/maximilianoacosta-stack/buan314-370-project-acosta has the 370 how do I take it off" | Explained how to rename the repository, what it would break, and that the course instructions use that name. No rename made. | prompt_log.md |
