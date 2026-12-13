@@ -24,4 +24,5 @@ writeLines(c("# Codebook for data/processed/state_year.csv", "", "Definitions of
   "| Name | Label | Type | Units | Allowed values | Missing | From | Transformation | Notes |", "|---|---|---|---|---|---|---|---|---|",
   sprintf("| %s | %s | %s | %s | %s | %s | %s | %s | %s |", m$name, m$label, m$type, m$units, values, miss, m$from, m$how, ifelse(is.na(m$notes), "", m$notes))),
   "documentation/codebook.md")
+cat("\nUsed only in exploration (not saved in the data): period = 1995-2004, 2005-2014, 2015-2025, from year.\n", file = "documentation/codebook.md", append = TRUE)
 cat("Codebook rows:", nrow(m), " Columns in file:", ncol(d), "\n")

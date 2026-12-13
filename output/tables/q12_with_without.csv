@@ -1,0 +1,4 @@
+data,rows,population,unemployment_rate,poverty_rate,income_pct_us,group_size
+all rows,1550,0.4,0.27,0.13,0.17,
+without 2021,1500,0.4,0.27,0.12,0.17,
+without flagged rows,1490,0.38,0.27,0.14,0.15,

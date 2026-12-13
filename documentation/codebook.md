@@ -19,3 +19,5 @@ Definitions of the raw columns are in data_dictionary.md.
 | above_median | Rate above the median of the 50 states that year | Category | 0 or 1 | 0 to 1 | 0.0% | robbery_rate | 1 if above | 1 = above |
 | next_robbery_rate | Robbery rate the following year | Number | per 100,000 | 5.617 to 393.2 | 3.2% | robbery_rate | Next year, same state | Numeric target; blank for 2025 |
 | next_above_median | Above the median the following year | Category | 0 or 1 | 0 to 1 | 3.2% | above_median | Next year, same state | Yes-or-no target; 1 = above |
+
+Used only in exploration (not saved in the data): period = 1995-2004, 2005-2014, 2015-2025, from year.

@@ -1,0 +1,5 @@
+factor,years,first5,last5,change,lowest,highest
+income_pct_us,31,0.26,0.32,0.06,0.05,0.38
+population,31,0.57,0.54,-0.03,0.41,0.61
+poverty_rate,31,0.14,0.07,-0.07,0.01,0.29
+unemployment_rate,31,0.28,0.56,0.28,0.13,0.67

@@ -1,0 +1,51 @@
+state,region,years_above,switches
+Washington,West,12,9
+Mississippi,South,14,8
+Oklahoma,South,7,7
+Virginia,South,3,6
+Connecticut,Northeast,25,5
+Kentucky,South,2,4
+Massachusetts,Northeast,17,4
+Wisconsin,Midwest,5,4
+Alabama,South,26,3
+Hawaii,West,9,3
+Michigan,Midwest,20,3
+South Carolina,South,26,3
+Alaska,West,15,2
+Arkansas,South,1,2
+Florida,South,28,2
+Georgia,South,30,2
+Indiana,Midwest,26,2
+New Jersey,Northeast,29,2
+New Mexico,West,28,2
+Oregon,West,6,2
+Colorado,West,7,1
+Louisiana,South,30,1
+Minnesota,Midwest,6,1
+Arizona,West,31,0
+California,West,31,0
+Delaware,South,31,0
+Idaho,West,0,0
+Illinois,Midwest,31,0
+Iowa,Midwest,0,0
+Kansas,Midwest,0,0
+Maine,Northeast,0,0
+Maryland,South,31,0
+Missouri,Midwest,31,0
+Montana,West,0,0
+Nebraska,Midwest,0,0
+Nevada,West,31,0
+New Hampshire,Northeast,0,0
+New York,Northeast,31,0
+North Carolina,South,31,0
+North Dakota,Midwest,0,0
+Ohio,Midwest,31,0
+Pennsylvania,Northeast,31,0
+Rhode Island,Northeast,0,0
+South Dakota,Midwest,0,0
+Tennessee,South,31,0
+Texas,South,31,0
+Utah,West,0,0
+Vermont,Northeast,0,0
+West Virginia,South,0,0
+Wyoming,West,0,0

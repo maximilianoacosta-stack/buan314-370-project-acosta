@@ -1,0 +1,13 @@
+region,period,rows,share_above_median,group_size
+Midwest,1995-2004,120,0.4,
+Midwest,2005-2014,120,0.42,
+Midwest,2015-2025,132,0.39,
+Northeast,1995-2004,90,0.51,
+Northeast,2005-2014,90,0.56,
+Northeast,2015-2025,99,0.37,
+South,1995-2004,160,0.69,
+South,2005-2014,160,0.68,
+South,2015-2025,176,0.59,
+West,1995-2004,130,0.35,
+West,2005-2014,130,0.32,
+West,2015-2025,143,0.58,

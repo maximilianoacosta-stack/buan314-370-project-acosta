@@ -1,0 +1,9 @@
+region,income_group,rows,median_rate,mean_rate,group_size
+Midwest,lower half,185,56.47,67.08,
+Midwest,upper half,187,79.86,88.07,
+Northeast,lower half,124,30.65,69.36,
+Northeast,upper half,155,92.32,90.17,
+South,lower half,248,84.13,90.41,
+South,upper half,248,130.15,131.53,
+West,lower half,186,61.49,69.79,
+West,upper half,217,80.93,97.4,

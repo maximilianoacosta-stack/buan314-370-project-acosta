@@ -1,0 +1,6 @@
+region,rows,states,cor_population_rate,cor_population_count,rate_change_per_million,group_size
+All states,1550,50,0.4,0.89,3.58,
+Midwest,372,12,0.73,0.85,9.73,
+Northeast,279,9,0.69,0.86,7.23,
+South,496,16,0.11,0.82,1.01,
+West,403,13,0.41,0.94,2.67,
