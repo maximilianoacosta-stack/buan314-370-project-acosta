@@ -4,7 +4,7 @@ Maximiliano Acosta · BUAN 314-370 course project · University of San Diego
 
 Looking at why some states have more robberies than others, and whether that changed as robbery dropped from 1995 to 2025.
 
-**Status:** data cleaned, models fitted and a first version of the static report compiled. The interactive report is not done yet.
+**Status:** data cleaned, models fitted and a first version of the static report compiled. A first version of the interactive report is built.
 
 ## Research question
 How are differences in state robbery rates related to population size, unemployment, poverty, and household income, and how have these relationships changed as robbery rates declined between 1995 and 2025?
@@ -13,7 +13,7 @@ The three problem statements and the viability scorecard are in [documentation/p
 
 ## Links
 - Static report (PDF): [report/buan314-370-report-acosta.pdf](report/buan314-370-report-acosta.pdf)
-- Interactive report: not yet available
+- Interactive report: [docs/index.html](docs/index.html) (not yet published on GitHub Pages)
 - Postmortem: not yet written
 
 ## Data
@@ -24,7 +24,7 @@ FBI estimated crimes, BLS state unemployment, and Census SAIPE poverty and incom
 2. In the R console: `install.packages(c("readr", "dplyr", "readxl", "tidyr", "ggplot2"))`
 3. Download this repository and unzip it.
 4. Set the working directory to the project folder.
-5. Run in this order: `source("scripts/01_viability_screen.R")`, then `02_audit_raw.R`, `03_clean.R`, `04_validate.R`, `05_codebook.R`, `06_explore.R`, `08_figures.R`, `09_models.R` and `10_report_files.R` the same way (`07_style.R` is loaded by `08_figures.R`).
+5. Run in this order: `source("scripts/01_viability_screen.R")`, then `02_audit_raw.R`, `03_clean.R`, `04_validate.R`, `05_codebook.R`, `06_explore.R`, `08_figures.R`, `09_models.R`, `10_report_files.R` and `11_export_page_data.R` the same way (`07_style.R` is loaded by `08_figures.R`).
 
 ## AI-use statement
 I used Claude and Google Gemini on this project. I used them to write the R code, download and compile the data, help me look over and describe the data, help me interpret results, create graphs in RStudio, fix errors in RStudio, draft report text and documentation, and keep my work in line with the project instructions. To check their work, I ran the correlation screen on my own computer and got the same numbers. My prompts to Claude are recorded in [documentation/prompt_log.md](documentation/prompt_log.md).

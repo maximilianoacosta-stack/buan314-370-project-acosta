@@ -15,3 +15,5 @@ Rows before and after refer to the FBI table, then the joined table.
 | 7 | Joined Census median household income by state and year; text converted to numbers | Adds a factor from the research question (plan 4A, 5A, 12A) | 1550 | 1550 | 03_clean.R |
 | 8 | Added income as a percent of the U.S. median of the same year | Makes years comparable despite inflation (plan 9B) | 1550 | 1550 | 03_clean.R |
 | 9 | Created region, robbery_rate, year_2021, above_median and next-year targets | Needed for the two models and the 2021 flag (plan 8B, 13A) | 1550 | 1550 | 03_clean.R |
+
+Interactive report (`11_export_page_data.R`): the processed data are not changed. For the page only, the script summarizes them (regional medians, state averages, box summaries, correlations) and rounds numbers to 4 decimals.
