@@ -1,0 +1,4 @@
+state,rate_2025,population_millions,unemployment_2025,region,predicted_rate_2026,probability_above_median_2026,beyond_data_range
+California,94.9,39.36,5.5,West,91.8,1.02,no
+Ohio,39.6,11.9,4.6,Midwest,38.9,0.33,no
+Texas,52,31.71,4.2,South,51.1,0.76,no

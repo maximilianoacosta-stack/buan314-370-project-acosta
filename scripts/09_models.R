@@ -53,3 +53,13 @@ for (i in which(m$year == 2024 & m$state %in% c("California", "Ohio", "Texas")))
   hand <- b[[1]] + b[[2]] * x$robbery_rate + b[[3]] * x$population_millions + b[[4]] * x$unemployment_rate + reg_term
   cat(sprintf("%s 2024: rate %.1f, pop %.2f m, unemployment %.1f, %s -> predicted %.1f, actual 2025 %.1f\n",
               x$state, x$robbery_rate, x$population_millions, x$unemployment_rate, x$region, hand, x$next_robbery_rate)) }
+
+# --- Three cases: use 2025 values to predict 2026 ---
+cases <- d |> filter(year == 2025, state %in% c("California", "Texas", "Ohio"))
+rng <- sapply(c("robbery_rate", "population_millions", "unemployment_rate"), function(v) range(m[[v]]))
+beyond <- apply(cases[colnames(rng)], 1, function(r) any(r < rng[1, ] | r > rng[2, ]))
+sc <- data.frame(state = cases$state, rate_2025 = round(cases$robbery_rate, 1), population_millions = round(cases$population_millions, 2),
+  unemployment_2025 = cases$unemployment_rate, region = cases$region, predicted_rate_2026 = round(predict(reg, cases), 1),
+  probability_above_median_2026 = round(predict(lpm, cases), 2), beyond_data_range = ifelse(beyond, "yes", "no"))
+write_csv(sc, "output/tables/scenario_predictions.csv")
+cat("\n--- Scenario predictions ---\n"); print(sc, row.names = FALSE); print(coef(reg)); print(cases[c("state", "robbery_rate", "population_millions", "unemployment_rate")])

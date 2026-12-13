@@ -17,3 +17,5 @@
 **I compare income with the U.S. median of the same year.** Dollar amounts from 1995 and 2025 cannot be compared directly because of inflation. A percent of that year's national median can.
 
 **I kept unusual rows and flagged them.** Rows with FBI notes and large one-year changes are published figures, and I have no evidence they are wrong. 2021 has its own flag because the FBI changed reporting systems.
+
+**I left the 2025 rows out when fitting the models.** Each model predicts the following year, and there is no following year for 2025 yet, so those 50 rows have no outcome to learn from. They stay in the data, and I use the 2025 values of California, Texas and Ohio to predict 2026.
