@@ -13,7 +13,7 @@ The three problem statements and the viability scorecard are in [documentation/p
 
 ## Links
 - Static report (PDF): [report/buan314-370-report-acosta.pdf](report/buan314-370-report-acosta.pdf)
-- Interactive report: [docs/index.html](docs/index.html) (not yet published on GitHub Pages)
+- Interactive report: https://maximilianoacosta-stack.github.io/buan314-370-project-acosta/
 - Postmortem: not yet written
 
 ## Data
