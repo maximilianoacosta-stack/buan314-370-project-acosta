@@ -8,20 +8,20 @@ Ratings: **strong partner**, **useful with supervision**, or **left more to be d
 
 | Task | Rating | Evidence | What I had to supply or catch |
 |---|---|---|---|
-| Brainstorming research questions |  |  |  |
-| Refining the problem statements |  |  |  |
-| Searching for data |  |  |  |
-| Checking data viability |  |  |  |
-| Collecting data and recording provenance |  |  |  |
-| Cleaning and preprocessing |  |  |  |
-| Building the codebook |  |  |  |
-| Exploratory analysis |  |  |  |
-| Prototyping the visualizations |  |  |  |
-| The interactive HTML report |  |  |  |
-| Regression models |  |  |  |
-| Version control and GitHub |  |  |  |
-| The replication package |  |  |  |
-| The static report in LaTeX |  |  |  |
+| Brainstorming research questions |  | [14] I asked which question fit best; the assistant recommended one. [15] I chose my question. |  |
+| Refining the problem statements |  | [16] My draft: problems listed with target, missing drivers, unit and objective. [17] Revised version passed. |  |
+| Searching for data |  | [4] My three files were unsuitable. [5] I asked for the built-in browser and the files were downloaded. |  |
+| Checking data viability | Left more to be desired | [8] The "rate will increase" target failed (0.12). [12] The script could not find the data file (wrong working directory). |  |
+| Collecting data and recording provenance |  | [6] Repeated Census downloads under one file name. |  |
+| Cleaning and preprocessing | Left more to be desired | [23] The audit showed an earlier claim about missing 2025 data for Florida and North Dakota was wrong. |  |
+| Building the codebook | Useful with supervision | [26] The assistant wrote the codebook and wrangling log. |  |
+| Exploratory analysis | Left more to be desired | [28] I gave my expectations and the assistant computed the tables. No problem is recorded in the log. |  |
+| Prototyping the visualizations | Left more to be desired | [30] The assistant made six figures. No problem is recorded in the log. |  |
+| The interactive HTML report | Useful with supervision | [41] The page was built; rounding and label problems were fixed in testing. |  |
+| Regression models | Useful with supervision | [32] I wrote my four expectations first, then both models were fitted. |  |
+| Version control and GitHub | Useful with supervision | [20] The upload was refused for lack of access. [21] It worked after I fixed access. |  |
+| The replication package | Useful with supervision | [20] I had the assistant remove an AI-use statement written in my name. |  |
+| The static report in LaTeX | Useful with supervision | [36] I asked for a more professional format. [38] Table 3 was not mentioned in the text and was fixed. |  |
 | Preparing the presentation | Not needed anymore | Announcement posted December 9: no asynchronous recorded presentation for project deliverables. | Not needed anymore |
 
 ## Six questions (about 500 to 800 words in all)
