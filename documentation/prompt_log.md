@@ -84,3 +84,4 @@ Assistant: Claude (Claude Code harness in the Claude app). All entries are Decem
 | 78 | "I have a question why do you tell me my project is ready to submit but then when I ask if there is anything else you tell me there is still things that need to be completed?" | Admitted saying it was ready before checking the full checklist. | prompt_log.md |
 | 79 | (pasted my model figure sentences with numbers and my rewritten postmortem answer 4) | Added them to the report, web page and postmortem; changed \"flags\" to \"including\" for the 179 predictions. | 05_models.tex, docs/index.html, postmortem.md |
 | 80 | (attached the recompiled report PDF) | Checked it against the latest source and replaced the PDF in the report folder. | report/buan314-370-report-acosta.pdf, prompt_log.md |
+| 81 | "okay great so i just have to submit this link? and then the professor will see everything about this project?" | Explained what the repository link shows. | prompt_log.md |
