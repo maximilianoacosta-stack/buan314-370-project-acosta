@@ -86,3 +86,6 @@ Assistant: Claude (Claude Code harness in the Claude app). All entries are Decem
 | 80 | (attached the recompiled report PDF) | Checked it against the latest source and replaced the PDF in the report folder. | report/buan314-370-report-acosta.pdf, prompt_log.md |
 | 81 | "okay great so i just have to submit this link? and then the professor will see everything about this project?" | Explained what the repository link shows. | prompt_log.md |
 | 82 | "i tested it and its publushed and it works, slides and presentation is dropped, so stop mentioning it, prompt log for google gemini I used on a different computer and have been doing th eproject on the side with my other ocmputer in class" | Recorded that I tested the published page and that Gemini was used on another computer. | prompt_log.md |
+| 83 | "add note" | Added a note that the Gemini prompts from another computer are not in this log. | prompt_log.md |
+
+**Note on Google Gemini:** I also used Google Gemini on a different computer while working on this project in class. Those prompts are not included in this log.
