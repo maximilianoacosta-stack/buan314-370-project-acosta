@@ -13,3 +13,7 @@
 **I changed my yes/no target.** I first wanted to predict whether a state's robbery rate would increase. The strongest correlation was only 0.12, below the course minimum of 0.2. I now predict whether a state will be above the national median the following year.
 
 **I treat results as associations.** These data can show what moves together, not what causes robbery.
+
+**I compare income with the U.S. median of the same year.** Dollar amounts from 1995 and 2025 cannot be compared directly because of inflation. A percent of that year's national median can.
+
+**I kept unusual rows and flagged them.** Rows with FBI notes and large one-year changes are published figures, and I have no evidence they are wrong. 2021 has its own flag because the FBI changed reporting systems.

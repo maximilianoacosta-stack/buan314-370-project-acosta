@@ -4,7 +4,7 @@ Maximiliano Acosta · BUAN 314-370 course project · University of San Diego
 
 Looking at why some states have more robberies than others, and whether that changed as robbery dropped from 1995 to 2025.
 
-**Status:** proposal stage. Reports and recording are not done yet.
+**Status:** data cleaned and checked. Reports and recording are not done yet.
 
 ## Research question
 How are differences in state robbery rates related to population size, unemployment, poverty, and household income, and how have these relationships changed as robbery rates declined between 1995 and 2025?
@@ -25,4 +25,4 @@ FBI estimated crimes, BLS state unemployment, and Census SAIPE poverty and incom
 2. In the R console: `install.packages(c("readr", "dplyr", "readxl"))`
 3. Download this repository and unzip it.
 4. Set the working directory to the project folder.
-5. `source("scripts/01_viability_screen.R")`
+5. Run in this order: `source("scripts/01_viability_screen.R")`, then `02_audit_raw.R`, `03_clean.R`, `04_validate.R` and `05_codebook.R` the same way.

@@ -29,7 +29,7 @@ Evidence comes from the four downloaded files and scripts/01_viability_screen.R.
 | License | Pass | DOJ: "Unless otherwise indicated, information on Department of Justice websites is in the public domain" (https://justice.gov/legalpolicies). BLS: material "is in the public domain, except for previously copyrighted photographs and illustrations" (https://www.bls.gov/opub/copyright-information.htm). Census: cite the Bureau as source (https://census.gov/about/policies/citation.html); that page does not state public-domain status. | Confirm the Census reuse terms and that the DOJ notice covers the FBI site. |
 | Relevance | Pass | Has robbery counts and population, plus unemployment, poverty and income. | |
 | Granularity | Pass | One row is one state in one year. | |
-| Size | Pass | 1,548 rows (50 states, 1995-2025). The screen left out Florida and North Dakota in 2025 because their names carry a footnote number ("Florida3"); the FBI notes limited 2025 data for both. Fixing the names would give 1,550 rows, pending my approval. 1,498 rows have a next-year outcome. | |
+| Size | Pass | After cleaning, 1,550 rows (50 states, 1995-2025); 1,500 have a next-year outcome. The screen before cleaning used 1,548. | |
 | Variable mix | Pass | Numeric: year, robbery rate, population, unemployment rate, poverty rate, median income. Categorical: state, region (from R's state.region), above/below national median (two categories). | |
 | Correlation | Pass | Next year's rate: 0.99 with this year's rate, 0.41 with population. Above median next year: 0.67 with this year's rate, 0.47 with population. The 0.99 is near 1 because state rates change slowly; it will be disclosed. | |
 | Documentation | Concern | Every raw column is listed in data_dictionary.md. Unemployment, poverty, income and robbery are defined by their publishers; some other columns, including the FBI population column, have no definition found. | Find the FBI's definition of its population column before writing the codebook. |
@@ -44,6 +44,6 @@ Evidence comes from the four downloaded files and scripts/01_viability_screen.R.
 
 ## Known cautions
 - Poverty and income estimates from 2005 on use a different survey (ACS instead of CPS), which the Census Bureau says reduces comparability between years.
-- Household income is not yet adjusted for inflation.
+- Income is compared as a percent of the U.S. median of the same year. On this measure its correlation with next year's rate is 0.17, not the -0.27 the screen showed with unadjusted dollars.
 - 2025 unemployment averages cover 11 months (October is missing because of the government shutdown).
 - These are associations, not causes.
