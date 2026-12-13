@@ -1,7 +1,7 @@
-\section{Predictive models}
+\section{Predictive Models}
 Both models are ordinary linear regressions. They use information from one year to predict the next, after that year's data are published. The 50 rows from 2025 are left out of fitting because there is no following year yet, which leaves 1,500 rows.
 
-\subsection{Predictors and what I expected}
+\subsection{Predictors and expectations}
 \begin{itemize}
 \item \textbf{This year's robbery rate:} A higher rate pushes next year's robbery up because crime levels tend to carry momentum from one year to the next rather than resetting to zero.
 \item \textbf{Population:} A bigger population pushes it up because larger populations concentrate more people, crowds, and public activity in ways that create more robbery opportunities even on a per-person basis.
@@ -16,8 +16,8 @@ Population is in millions, unemployment in percent, and the region terms are 1 o
 Holding the other predictors fixed, each of these goes with the following change in next year's rate per 100,000: one more robbery per 100,000 this year, $+0.94$; one million more people, $+0.01$; one more point of unemployment, $-0.02$. Compared with the Midwest, the Northeast is 0.45 lower, the South 0.31 higher and the West 0.62 higher.
 \tab{fitreg}{Fit of the rate model}{fit_regression}
 Figures~\ref{fig:model_predicted_actual} and~\ref{fig:model_errors} show the predictions and their errors.
-\fig{0.82}{model_predicted_actual}{Predicted and actual robbery rates}
-\fig{0.82}{model_errors}{Prediction errors against predicted values}
+\fig{0.72}{model_predicted_actual}{Predicted and actual robbery rates}
+\fig{0.72}{model_errors}{Prediction errors against predicted values}
 
 \subsection{Model 2: above the national median next year}
 The target is 1 if the state is above the median next year and 0 otherwise. A prediction of 0.5 or more counts as yes.
@@ -27,13 +27,14 @@ Holding the other predictors fixed, the chance of being above the median changes
 \tab{fitlpm}{Fit of the yes-or-no model}{fit_lpm}
 \tab{class}{Predicted against actual}{classification}
 Table~\ref{tab:fitlpm} gives the fit and Table~\ref{tab:class} the classifications. Figure~\ref{fig:model_probability} shows the predicted probabilities.
-\fig{0.82}{model_probability}{Predicted probabilities by actual outcome}
+\fig{0.72}{model_probability}{Predicted probabilities by actual outcome}
 
 \subsection{Three cases}
 Table~\ref{tab:cases} uses 2025 values to predict 2026. All three fall within the range of the data used to fit the models.
 \tab{cases}{Predictions for California, Ohio and Texas}{scenarios}
 California's predicted value is 1.02. A probability can't exceed 1, so I read this as ``very likely above the median.'' This is a known limitation of the linear probability model.
 
-\subsection{What I take from the models}
-% These are the assistant's draft sentences from documentation/interpretation.md. Rewrite in your own words.
+\subsection{Interpretation}
+% Drafted with AI help. Rewrite in your own words.
 This year's robbery rate is by far the strongest predictor. Population and unemployment add almost nothing to the rate model once this year's rate is included, but matter somewhat in the yes-or-no model. A likely reason, which I have not tested, is that a straight line fits a yes-or-no outcome less well. My guess about the South was only partly right: it was highest in the yes-or-no model, but the West was slightly higher in the rate model, where the regional gaps are small and uncertain.
+\FloatBarrier

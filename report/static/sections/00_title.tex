@@ -1,24 +1,30 @@
 \begin{titlepage}
 \centering
-\vspace*{3cm}
+\vspace*{2.8cm}
+\rule{\textwidth}{1pt}\par\vspace{0.5cm}
 {\LARGE\bfseries Robbery Rates Across U.S. States, 1995--2025\par}
-\vspace{1.5cm}
+\vspace{0.3cm}
+{\large What population, unemployment, poverty and income can and cannot explain\par}
+\vspace{0.4cm}\rule{\textwidth}{1pt}\par
+\vspace{1.6cm}
 {\large Maximiliano Acosta\par}
-BUAN 314-370, University of San Diego\par
+BUAN 314-370: Analytics Project\par
+University of San Diego\par
 December 2026\par
-\vspace{2cm}
+\vfill
+\small
 Repository: \url{https://github.com/maximilianoacosta-stack/buan314-370-project-acosta}\par
 Interactive report: not yet available\par
 Recorded presentation: not yet available
 \end{titlepage}
 
-\section*{Executive summary}
-% DRAFT written by the assistant. Rewrite in your own words (250 words at most).
-This report asks how differences in state robbery rates are related to population, unemployment, poverty and household income, and how those relationships changed as robbery declined. It uses 1,550 state-years for all 50 states from 1995 to 2025, combining FBI, Bureau of Labor Statistics and Census Bureau data.
+\section*{Executive Summary}
+% Drafted with AI help. Check every sentence and rewrite in your own words.
+This report examines how differences in state robbery rates relate to population, unemployment, poverty and household income as robbery declined. The data cover all 50 states from 1995 to 2025 (1,550 state-years) from the FBI, the Bureau of Labor Statistics and the Census Bureau.
 
-Three findings stand out. First, robbery fell in every region, by 62\% to 82\% in the median state. Second, within every region, states in the upper half of income had higher median robbery rates than states in the lower half, which was the opposite of what I expected. Third, unemployment's link with robbery across states rose from 0.28 in the first five years to 0.56 in the last five, yet year-to-year changes in the two barely move together (correlation $-0.07$).
+There are three main findings. Robbery fell in every region, by 62\% to 82\% in the median state. Within each region, states in the upper half of income had higher median robbery rates than those in the lower half. Unemployment's relationship with robbery across states strengthened, from a correlation of 0.28 in the first five years to 0.56 in the last five, although year-to-year changes in the two were nearly unrelated ($-0.07$).
 
-A model of next year's robbery rate is typically off by about 10 robberies per 100,000, mostly because this year's rate carries over. A second model correctly classifies 85\% of state-years as above or not above the national median, but gives some probabilities outside 0 to 1.
+The model of next year's robbery rate is typically off by about 10 robberies per 100,000, largely because rates persist from year to year. A second model correctly classifies 85\% of state-years as above or not above the national median, but produces some values outside 0 to 1.
 
-I recommend that the analyst use this year's robbery rate as the first screen for where to look closer, and not direct resources based on economic factors alone. These results show associations, not causes.
+The recommendation is to screen states by their current robbery rate and not to direct resources on economic measures alone. All results are associations, not causes.
 \clearpage
