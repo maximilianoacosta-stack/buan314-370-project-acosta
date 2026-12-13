@@ -14,7 +14,7 @@ The three problem statements and the viability scorecard are in [documentation/p
 ## Links
 - Static report (PDF): [report/buan314-370-report-acosta.pdf](report/buan314-370-report-acosta.pdf)
 - Interactive report: https://maximilianoacosta-stack.github.io/buan314-370-project-acosta/
-- Postmortem: not yet written
+- Postmortem: [documentation/postmortem.md](documentation/postmortem.md)
 
 ## Data
 FBI estimated crimes, BLS state unemployment, and Census SAIPE poverty and income. Downloaded files are in `data/raw`; see [documentation/data_provenance.md](documentation/data_provenance.md) and [documentation/data_dictionary.md](documentation/data_dictionary.md).

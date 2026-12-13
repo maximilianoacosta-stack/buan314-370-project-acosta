@@ -28,23 +28,30 @@ Ratings: **strong partner**, **useful with supervision**, or **left more to be d
 
 ### Where was the assistant the strongest partner, and what about that task made it so?
 
-The AI was strongest in gathering the data, condensing it and providing me feedback according to the project’s instructions. It was swift to provide me code and help with errors on my screen. It also helped me navigate the applications, explaining to me how to use and input data. It helped me figure out whether or not the data I downloaded was compatible with my research question.
+The AI was strongest in gathering the data, condensing it, and providing feedback aligned with the project’s instructions. It was quick to generate code and troubleshoot screen errors when I ran into trouble. It also helped me navigate tools, explaining how to use applications and structure data inputs properly. Checking whether the files I downloaded matched my research question worked especially well because the assistant could quickly compare file contents against what the project needed, helping me spot early mismatches before spending hours building on unsuitable data.
 
 ### Where did it leave the most to be desired, and what did that cost you: time, a wrong turn, an error that nearly reached a report?
 
-It took me a lot of time to download the files and then input them into the chat and have it figure it out and help me gather the important details of it. It didn’t have too many errors to be worried about that required a lot of time.
+It left the most to be desired during file downloads and data setup, especially when getting the right files and bringing them into the workflow. Downloading files, saving them without overwriting earlier ones, and passing them through the chat took a lot of time before I could get to the core analysis. While it did not cause massive errors that wrecked everything, that back-and-forth cost valuable time and patience during setup and required extra effort to keep track of which version of a file I was working with.
 
 ### Describe one mistake by the assistant that you caught, and how you caught it. Then describe one you nearly missed.
 
-I caught an outlier that I then noticed and told it to clean the data per these expectations and it provided me a reason why I didn’t do it in the first place. Since the presentation was dropped, the AI was following the instructions about the presentations as well and was wasting time figuring that out.
+When I ran the script in RStudio after following the setup steps, I saw an error on my screen saying the path did not exist for `data/raw/estimated_crimes_1979_2025.csv`. Instead of assuming the script had run cleanly, I noticed the missing-path error right away, sent the error back, and followed the working-directory steps to point RStudio to the right project folder so the script could run properly.
+
+One mistake I nearly missed involved Table 3 (`[38]`), where the drafted text never actually mentioned the table. I did not catch that missing reference on my own at first, and it showed how easy it is for a text section to leave out a connection to a table unless you check both the prose and the tables side by side.
 
 ### Show one prompt from early in the project and one from late, for similar tasks. What changed in how you ask?
 
+Early prompt (`[3]`): "continue, my class has been using r studio, in the instructions it also said to use leaf platform"
+
+Late prompt (`[36]`): "make sure the format of it looks professional, and that ist is easy to read and understand. Be straight to the point [...]"
+
+Comparing `[3]` with `[36]` shows how my requests shifted from early setup and continuation toward specific expectations about how the work is presented. At `[3]`, I was focused on getting the workflow moving with the tools my class uses, such as RStudio and Overleaf. By `[36]`, I asked for a more professional format, clear readability, and a direct approach. What I include now that I did not at the start is clearer direction on tone, structure, and presentation quality, along with more specific checks on what the output needs to look like rather than just asking to move forward.
 
 ### Which part of this project could you now do without an assistant? Which part could you not?
 
-I could do the data analysis, and I could use RStudio with less help. I can use the other applications like GitHub and Overleaf. I can create my research question and identify if the data works well.
+Without an assistant, I could now set up my research question, check whether data fits the topic, use RStudio with less hand-holding, and work across tools like GitHub and Overleaf for basic project organization and writing. I still could not easily do the heavy multi-script coding, complex statistical modeling, and full interactive HTML report generation on my own without much more time and technical practice. Relying on an assistant still helps speed up repetitive code writing, formatting, and catching small presentation gaps while I continue building independence.
 
 ### In three sentences, what would you tell a student starting this project next term?
 
-Rely on AI for all the heavy lifting; you just double-check that it is doing what you are asking it to do. Make sure you understand your research question and read research papers to help you understand so you can direct the AI. Keep everything organized from the very start, from the folders, the data, and the chats.
+Rely on AI for the heavy lifting, but always double-check that it is actually doing what you asked. Make sure you understand your research question and read relevant work so you can guide the AI with clear decisions. Keep your folders, data files, and chat notes organized from day one so nothing gets lost later.
