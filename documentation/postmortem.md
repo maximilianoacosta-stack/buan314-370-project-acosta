@@ -46,7 +46,7 @@ Early prompt (`[3]`): "continue, my class has been using r studio, in the instru
 
 Late prompt (`[36]`): "make sure the format of it looks professional, and that ist is easy to read and understand. Be straight to the point [...]"
 
-For a closer comparison of similar project tasks, look at how I directed formatting and report presentation earlier versus in [36]: earlier in the project ([3]), I asked to continue with RStudio and Overleaf ("leaf platform") for the class workflow, and later in [36], I asked for a more professional format that is easy to read and straight to the point. While [3] was about getting the right tools and platforms in place, [36] focused more specifically on how the written output should look and read. What changed in how I ask is that I now state clearer expectations about tone, readability, and polish for the deliverable itself rather than just setting up the workflow or moving to the next step.
+Comparing `[3]` with `[36]` shows how my requests shifted from early setup and continuation toward specific expectations about how the work is presented. At `[3]`, I was focused on getting the workflow moving with the tools my class uses, such as RStudio and Overleaf. By `[36]`, I asked for a more professional format, clear readability, and a direct approach. What I include now that I did not at the start is clearer direction on tone, structure, and presentation quality, along with more specific checks on what the output needs to look like rather than just asking to move forward.
 
 ### Which part of this project could you now do without an assistant? Which part could you not?
 

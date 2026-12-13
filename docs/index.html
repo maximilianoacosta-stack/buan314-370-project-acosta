@@ -110,9 +110,9 @@ footer{margin:48px 0;font-size:15px}
 <div class="scroll" id="t-reg"></div>
 <p>The rate model has an R-squared of 0.971 and a root mean squared error of 9.97 robberies per 100,000.</p>
 <figure id="f-pred"><p class="ftitle">The model's predictions are typically off by about 10 robberies per 100,000</p><div class="legend"></div><div class="chart"></div><figcaption>Predicted and actual robbery rates. The dashed line marks a perfect prediction. 1,500 state-years used to fit and to judge the model.</figcaption></figure>
-<p>This figure compares what the model predicted to the actual robbery rates and shows how close the predictions track the real numbers.</p>
+<p>This figure lines up predicted robbery rates against actual rates and shows how closely the model tracks them, with a typical error of about 10.</p>
 <figure id="f-err"><p class="ftitle">Prediction errors spread wider as the predicted rate gets higher</p><div class="legend"></div><div class="chart"></div><figcaption>Prediction errors against predicted values. 1,500 state-years.</figcaption></figure>
-<p>This figure shows how big the misses are across rows and where the model is farther off from actual rates.</p>
+<p>This figure shows the size of the misses and how errors get wider at higher predicted rates, with a typical error around 10.</p>
 <h3>Model 2: above the national median next year</h3>
 <p>The target is 1 if the state is above the median next year and 0 otherwise. A prediction of 0.5 or more counts as yes.</p>
 <div class="eq">P = −0.1194 + 0.00449 Rate + 0.0164 Pop + 0.0169 Unemp + 0.036 NE + 0.053 South − 0.028 West</div>
@@ -120,7 +120,7 @@ footer{margin:48px 0;font-size:15px}
 <p>The model classifies 85.3% of state-years correctly, against 50% for always guessing one answer. Its R-squared is 0.50, and 179 predictions (11.9%) fall below 0 or above 1.</p>
 <div class="scroll" id="t-class"></div>
 <figure id="f-prob"><p class="ftitle">The yes-or-no model classified 85% of state-years correctly</p><div class="chart"></div><figcaption>Predicted probabilities by actual outcome. The dashed line is the 0.5 cut-off.</figcaption></figure>
-<p>This figure shows the predicted yes-or-no values including cases that fall outside the 0 to 1 range.</p>
+<p>This figure shows the yes-or-no model outputs across rows, including the 179 predictions that land outside 0 to 1.</p>
 <h3>Three cases</h3>
 <p>These use 2025 values to predict 2026. All three fall within the range of the data used to fit the models.</p>
 <div class="scroll" id="t-cases"></div>

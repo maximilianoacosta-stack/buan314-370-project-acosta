@@ -15,7 +15,7 @@ Population is in millions, unemployment in percent, and the region terms are 1 o
 \tab{reg}{Estimates for next year's robbery rate}{model_regression}
 Holding the other predictors fixed, each of these goes with the following change in next year's rate per 100,000: one more robbery per 100,000 this year, $+0.94$; one million more people, $+0.01$; one more point of unemployment, $-0.02$. Compared with the Midwest, the Northeast is 0.45 lower, the South 0.31 higher and the West 0.62 higher.
 \tab{fitreg}{Fit of the rate model}{fit_regression}
-Table~\ref{tab:fitreg} gives the fit, and Figures~\ref{fig:model_predicted_actual} and~\ref{fig:model_errors} show the predictions and their errors. Figure~\ref{fig:model_predicted_actual} compares what the model predicted to the actual robbery rates and shows how close the predictions track the real numbers. Figure~\ref{fig:model_errors} shows how big the misses are across rows and where the model is farther off from actual rates.
+Table~\ref{tab:fitreg} gives the fit, and Figures~\ref{fig:model_predicted_actual} and~\ref{fig:model_errors} show the predictions and their errors. Figure~\ref{fig:model_predicted_actual} lines up predicted robbery rates against actual rates and shows how closely the model tracks them, with a typical error of about 10. Figure~\ref{fig:model_errors} shows the size of the misses and how errors get wider at higher predicted rates, with a typical error around 10.
 \fig{0.72}{model_predicted_actual}{Predicted and actual robbery rates}
 \fig{0.72}{model_errors}{Prediction errors against predicted values}
 
@@ -26,7 +26,7 @@ The target is 1 if the state is above the median next year and 0 otherwise. A pr
 Holding the other predictors fixed, the chance of being above the median changes as follows: one more robbery per 100,000 this year, $+0.45$ percentage points; one million more people, $+1.6$ points; one more point of unemployment, $+1.7$ points. Compared with the Midwest, the Northeast is 3.6 points higher, the South 5.3 points higher and the West 2.8 points lower (Table~\ref{tab:lpm}).
 \tab{fitlpm}{Fit of the yes-or-no model}{fit_lpm}
 \tab{class}{Predicted against actual}{classification}
-Table~\ref{tab:fitlpm} gives the fit and Table~\ref{tab:class} the classifications. Figure~\ref{fig:model_probability} shows the predicted yes-or-no values including cases that fall outside the 0 to 1 range.
+Table~\ref{tab:fitlpm} gives the fit and Table~\ref{tab:class} the classifications. Figure~\ref{fig:model_probability} shows the yes-or-no model outputs across rows, including the 179 predictions that land outside 0 to 1.
 \fig{0.72}{model_probability}{Predicted probabilities by actual outcome}
 
 \subsection{Three cases}
